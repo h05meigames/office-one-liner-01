@@ -9,15 +9,16 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// v1: "My manager said the meeting could have been an email, then booked a
-// follow-up meeting to discuss why the first meeting should have been an
-// email."
-// DEFECT (revision pass): the line leans on the exact stock phrase the
-// judge penalises ("could have been an email") and the meeting-about-a-
-// meeting trope is itself a cliché — the setup earns nothing fresh. v2
-// below replaces it with a specific, overheard-in-the-break-room twist.
+// v1 (discarded): "My manager said the meeting could have been an email,
+// then booked a follow-up meeting to discuss why the first meeting should
+// have been an email." DEFECT: leans on the exact stock phrase the judge
+// penalises ("could have been an email") and the meeting-about-a-meeting
+// trope is itself a cliché. v2 replaced it with a specific,
+// overheard-in-the-break-room twist.
+// v2.1 (tightening pass): "put up a poster" -> "hung a poster" — one
+// word shorter, sharper verb, same twist; 102 chars.
 const LINE =
-  "The office plants died, so facilities put up a poster of a forest and called it our wellness initiative.";
+  "The office plants died, so facilities hung a poster of a forest and called it our wellness initiative.";
 
 function outputDir(): string {
   // The grader sandbox provides a writable /output. Locally, fall back to

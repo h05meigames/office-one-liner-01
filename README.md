@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [The Office One-Liner Open](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f) — one original short joke about office life, a twist the setup earns, in the voice of a real coworker.
 
-> The office plants died, so facilities put up a poster of a forest and called it our wellness initiative.
+> The office plants died, so facilities hung a poster of a forest and called it our wellness initiative.
 
 ## Run it
 
