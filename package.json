@@ -1,0 +1,1 @@
+{"description":"make.fun entry: one original short joke about office life (The Office One-Liner Open)","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"office-one-liner-01","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
